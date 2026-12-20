@@ -4,6 +4,8 @@ A proposed local-first companion for [Immich](https://immich.app/) that helps pe
 
 **Status** — Design and evaluation. There is no installable release yet. Please use synthetic examples in all contributions.
 
+[Roadmap and release criteria](ROADMAP.md) · [Compatibility study](EVALUATION.md)
+
 ## The problem
 
 A screenshot of a train timetable might belong to both a trip and a transit collection. You may also want to keep some topics searchable on demand while keeping them out of everyday browsing. The goal is one original, several ways to find it, and control over what resurfaces.
