@@ -1,0 +1,19 @@
+name: Compatibility result or proposal
+description: Share a synthetic test result or describe a media organization problem.
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Use invented examples only. Do not include files, private URLs, real metadata or raw logs.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What should happen?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Synthetic example and observed result
+      description: For compatibility testing include the Immich version and whether you used the UI or API.
+    validations:
+      required: true
